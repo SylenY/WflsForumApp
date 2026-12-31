@@ -1,0 +1,17 @@
+.build/
+Build/
+*.app/
+*.ipa
+xcuserdata/
+.DS_Store
+.swiftpm/
+*.apk
+DerivedData/
+*.xcuserstate
+Android/.gradle/
+Android/build/
+Android/app/build/
+Android/local.properties
+*.keystore
+*.jks
+*.aab

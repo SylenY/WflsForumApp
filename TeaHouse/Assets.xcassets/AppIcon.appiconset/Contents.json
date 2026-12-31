@@ -1,0 +1,74 @@
+{
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "images": [
+    {
+      "filename": "icon-1024-0.png",
+      "size": "1024x1024",
+      "idiom": "universal",
+      "platform": "ios"
+    },
+    {
+      "filename": "icon-16-1.png",
+      "size": "16x16",
+      "idiom": "mac",
+      "scale": "1x"
+    },
+    {
+      "filename": "icon-16-2.png",
+      "size": "16x16",
+      "idiom": "mac",
+      "scale": "2x"
+    },
+    {
+      "filename": "icon-32-1.png",
+      "size": "32x32",
+      "idiom": "mac",
+      "scale": "1x"
+    },
+    {
+      "filename": "icon-32-2.png",
+      "size": "32x32",
+      "idiom": "mac",
+      "scale": "2x"
+    },
+    {
+      "filename": "icon-128-1.png",
+      "size": "128x128",
+      "idiom": "mac",
+      "scale": "1x"
+    },
+    {
+      "filename": "icon-128-2.png",
+      "size": "128x128",
+      "idiom": "mac",
+      "scale": "2x"
+    },
+    {
+      "filename": "icon-256-1.png",
+      "size": "256x256",
+      "idiom": "mac",
+      "scale": "1x"
+    },
+    {
+      "filename": "icon-256-2.png",
+      "size": "256x256",
+      "idiom": "mac",
+      "scale": "2x"
+    },
+    {
+      "filename": "icon-512-1.png",
+      "size": "512x512",
+      "idiom": "mac",
+      "scale": "1x"
+    },
+    {
+      "filename": "icon-512-2.png",
+      "size": "512x512",
+      "idiom": "mac",
+      "scale": "2x"
+    }
+  ]
+}
