@@ -47,6 +47,14 @@ cd Android
 - 未接入系统后台推送（APNs / FCM），实时更新仅在前台有效。
 - 未签名 IPA 无法直接安装，必须重签。
 
+## 下载
+
+最新版安装包见 [GitHub Releases](https://github.com/SylenY/WflsForumApp/releases/latest)：iOS 未签名 IPA、Android APK、macOS App。
+
+## 版本历史
+
+见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 相关站点
 
 - 论坛：https://forum.wflswiki.com
